@@ -76,3 +76,4 @@ allowBuilds:
   unrs-resolver: true
   usb: true
   utf-8-validate: true
+trustLockfile: true
